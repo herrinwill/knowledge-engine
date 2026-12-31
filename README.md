@@ -3,7 +3,8 @@
 Crypto rules in plain English, and a way to have your say. In English and Spanish.
 
 - Short lessons and a word guide
-- What each of the top 50 coins is for, with prices from [CoinGecko](https://www.coingecko.com)
+- Digital asset education focused on utility and real-world use cases, not market prices
+- Independent policy journalism, newsletter and podcast links from [Crypto in America](https://www.cryptoinamerica.com/)
 - How every U.S. senator voted on crypto
 - Open proposals, with help writing a public comment
 - New crypto rules from the [Federal Register](https://www.federalregister.gov), checked once a day
